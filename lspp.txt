@@ -1,0 +1,17 @@
+hooks should be called in order and shouldnot be inside the loops 
+
+rerender huda variable ko value preserve hunca so might not change. 
+
+props is a single object
+
+span is the text wrapper element which is used to style the certain labels or text.
+
+start using id as key and not index cause it will change and react needs to rerender all the things again. so use id as key
+
+| pipe symbol is like a union
+
+never give index while building app using react. always use the key. 
+
+using ref for the counter which stores the value but not rerenders when the  things are changed
+
+casing in different variables and the constant or components etc. 
