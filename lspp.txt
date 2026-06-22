@@ -15,3 +15,5 @@ never give index while building app using react. always use the key.
 using ref for the counter which stores the value but not rerenders when the  things are changed
 
 casing in different variables and the constant or components etc. 
+
+have to do assignment of making the lspp website cool
